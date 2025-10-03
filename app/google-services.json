@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "497576781661",
+    "project_id": "docu-561ba",
+    "storage_bucket": "docu-561ba.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:497576781661:android:cb0a9b773cfa8f45322ab4",
+        "android_client_info": {
+          "package_name": "com.example.doc"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDreai3iEj70X3GkXPYfGsk_YlzkfEzzwI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

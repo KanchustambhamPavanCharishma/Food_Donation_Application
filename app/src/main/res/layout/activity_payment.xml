@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:gravity="center"
+    android:padding="16dp"
+    android:background="#7FA3C8"
+    tools:context=".payment">
+
+
+    <ImageView
+        android:id="@+id/top_image"
+        android:layout_width="150dp"
+        android:layout_height="150dp"
+        android:layout_marginBottom="24dp"
+        android:background="#6B99C6"
+        android:elevation="8dp"
+        android:scaleType="centerCrop"
+        android:src="@drawable/logo" />
+
+    <EditText
+        android:id="@+id/upi_id"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="16dp"
+        android:background="#D9EDF6"
+        android:elevation="30dp"
+        android:gravity="center"
+        android:hint="Enter UPI ID"
+        android:textSize="30sp"
+        android:textColor="@android:color/black"
+        android:padding="12dp" />
+
+    <EditText
+        android:id="@+id/amount"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="16dp"
+        android:background="#CEE9F4"
+        android:elevation="30dp"
+        android:gravity="center"
+        android:hint="Enter Amount"
+        android:textSize="30sp"
+        android:inputType="numberDecimal"
+        android:padding="12dp" />
+
+    <Button
+        android:id="@+id/pay_button"
+        android:layout_width="212dp"
+        android:layout_height="74dp"
+        android:layout_margin="1sp"
+        android:layout_marginBottom="16dp"
+        android:backgroundTint="#ED91B0"
+        android:elevation="4dp"
+        android:onClick="pay"
+        android:padding="12dp"
+        android:text="Pay"
+        android:textColor="@android:color/black"
+        android:textSize="30sp"
+        android:textStyle="bold" />
+
+</LinearLayout>

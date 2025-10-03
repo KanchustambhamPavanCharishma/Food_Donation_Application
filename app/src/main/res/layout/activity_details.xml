@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/white"
+    tools:context=".details">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:text="Donation Details"
+        android:textColor="#123"
+        android:textStyle="bold"
+        android:textSize="35sp" />
+
+    <ImageView
+        android:layout_width="100sp"
+        android:layout_height="100sp"
+        android:layout_gravity="center"
+        android:layout_margin="20sp"
+        android:src="@drawable/form" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="10sp"
+        android:text="Please tick the type of food"
+        android:textColor="@color/black"
+        android:textSize="25sp" />
+
+    <CheckBox
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_margin="1sp"
+        android:text="Prepared meals"
+        android:textColor="@color/black"
+        android:textSize="15sp" />
+
+    <CheckBox
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="1sp"
+        android:text="Unprepared ingredients"
+        android:textColor="@color/black"
+        android:textSize="15sp" />
+
+    <CheckBox
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_margin="1sp"
+        android:text="Dairy products"
+        android:textColor="@color/black"
+        android:textSize="15sp" />
+
+    <CheckBox
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_margin="1sp"
+        android:text="others"
+        android:textColor="@color/black"
+        android:textSize="15sp" />
+
+    <EditText
+        android:id="@+id/qua"
+        android:layout_width="386dp"
+        android:layout_height="wrap_content"
+        android:layout_margin="1sp"
+        android:layout_marginTop="8dp"
+        android:textColor="#123"
+        android:hint="Enter the Quantity(approx)"
+        android:textSize="30sp" />
+
+    <EditText
+        android:id="@+id/phone"
+        android:layout_width="384dp"
+        android:layout_height="wrap_content"
+        android:layout_margin="1sp"
+        android:hint="Enter Contact no"
+        android:inputType="phone"
+        android:textColor="#123"
+        android:textSize="30sp" />
+
+    <Button
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:layout_margin="20sp"
+        android:backgroundTint="#B388FF"
+        android:text="Submit"
+        android:onClick="submit1"
+        android:textColor="#090909"
+        android:textSize="25sp"
+        app:cornerRadius="20dp" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:onClick="donatefund"
+        android:text="Donate fund"
+        android:textColor="#2E7D32"
+        android:textSize="30dp"
+        android:textStyle="bold" />
+
+</LinearLayout>
